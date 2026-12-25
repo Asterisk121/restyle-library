@@ -1,0 +1,5 @@
+{"id": "month-page", "version": 1, "title": "Month page", "about": "The whole month on the wallpaper", "size": [336, 336], "glass": false, "parts": [
+  {"draw": {"text": {"text": "{month}", "size": 36, "weight": 400}}, "at": [12, 0, 220, 48]},
+  {"draw": {"text": {"text": {"en": "Week {weekNumber}", "tr": "{weekNumber}. hafta", "zh-CN": "第 {weekNumber} 周"}, "size": 15, "weight": 500, "align": "right"}}, "at": [204, 8, 120, 36], "strength": 0.72},
+  {"draw": "month", "at": [0, 64, 336, 272]}
+]}

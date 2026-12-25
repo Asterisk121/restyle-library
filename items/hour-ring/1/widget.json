@@ -1,0 +1,5 @@
+{"id": "hour-ring", "version": 1, "title": "Hour ring", "about": "The hour in digits, the minutes as a ring that fills", "size": [224, 224], "glass": false, "parts": [
+  {"draw": {"ring": {"value": "minute", "line": 4}}, "at": [4, 4, 216, 216], "color": "accent"},
+  {"draw": {"text": {"text": "{hour}", "size": 96, "weight": 400, "align": "center"}}, "at": [0, 48, 224, 96]},
+  {"draw": {"text": {"text": "{minute}", "size": 24, "weight": 500, "align": "center"}}, "at": [0, 144, 224, 32], "strength": 0.72}
+]}

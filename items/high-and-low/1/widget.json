@@ -1,0 +1,9 @@
+{"id": "high-and-low", "version": 1, "title": "High and low", "about": "Where the temperature is between the low and the high of the day", "size": [320, 136], "glass": true, "parts": [
+  {"draw": {"text": {"text": "{degrees}", "size": 52, "weight": 400}}, "at": [24, 16, 128, 64], "when": ["weather"]},
+  {"draw": {"text": {"text": "{sky}", "size": 15, "weight": 500, "align": "right"}}, "at": [152, 24, 144, 24], "when": ["weather"]},
+  {"draw": {"text": {"text": {"en": "Feels like {feels}", "tr": "Hissedilen {feels}", "zh-CN": "体感 {feels}"}, "size": 15, "weight": 500, "align": "right"}}, "at": [152, 48, 144, 24], "strength": 0.72, "when": ["weather"]},
+  {"draw": {"text": {"text": "{low}", "size": 15, "weight": 500}}, "at": [24, 92, 40, 24], "strength": 0.72, "when": ["weather"]},
+  {"draw": {"slider": "degrees"}, "at": [68, 98, 184, 12], "color": "accent", "when": ["weather"]},
+  {"draw": {"text": {"text": "{high}", "size": 15, "weight": 500, "align": "right"}}, "at": [256, 92, 40, 24], "strength": 0.72, "when": ["weather"]},
+  {"draw": {"text": {"text": {"en": "No weather yet", "tr": "Hava durumu henüz yok", "zh-CN": "暂无天气"}, "size": 18, "weight": 500, "align": "center"}}, "at": [24, 52, 272, 32], "strength": 0.72, "when": ["noWeather"]}
+]}

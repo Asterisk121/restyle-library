@@ -1,0 +1,3 @@
+{"id": "week-line", "version": 1, "title": "Week line", "about": "Seven dates in a row, today in the accent colour", "size": [504, 100], "glass": false, "parts": [
+  {"draw": "weekLine", "at": [0, 0, 504, 100]}
+]}

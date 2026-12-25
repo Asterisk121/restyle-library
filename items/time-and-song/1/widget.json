@@ -1,0 +1,13 @@
+{"id": "time-and-song", "version": 1, "title": "Time and song", "about": "The time, and under it the song while music plays", "size": [480, 224], "glass": false, "parts": [
+  {"draw": {"text": {"text": "{hour}:{minute}", "size": 128, "weight": 400}}, "at": [0, 0, 480, 136]},
+  {"draw": {"cover": {"radius": 8}}, "at": [4, 152, 56, 56], "when": ["music"]},
+  {"draw": {"text": {"text": "{title}", "size": 18, "weight": 600}}, "at": [76, 154, 240, 28], "when": ["music"]},
+  {"draw": {"text": {"text": "{artist}", "size": 15, "weight": 500}}, "at": [76, 180, 240, 24], "strength": 0.72, "when": ["music"]},
+  {"draw": {"button": "previous"}, "at": [340, 160, 40, 40], "when": ["music"]},
+  {"draw": {"button": "playPause"}, "at": [388, 160, 40, 40], "when": ["music"]},
+  {"draw": {"button": "next"}, "at": [436, 160, 40, 40], "when": ["music"]},
+  {"draw": {"bar": "song"}, "at": [4, 220, 472, 4], "color": "accent", "when": ["music"]},
+  {"draw": {"text": {"text": {"en": "{weekday}, {date}", "tr": "{date} {weekday}", "zh-CN": "{date} {weekday}"}, "size": 18, "weight": 500}}, "at": [4, 152, 240, 32], "when": ["noMusic"]},
+  {"draw": "sky", "at": [252, 154, 28, 28], "when": ["noMusic", "weather"]},
+  {"draw": {"text": {"text": "{degrees}", "size": 18, "weight": 500}}, "at": [288, 152, 80, 32], "when": ["noMusic", "weather"]}
+]}

@@ -1,0 +1,7 @@
+{"id": "open-sky", "version": 1, "title": "Open sky", "about": "The sky drawn large beside the temperature", "size": [432, 168], "glass": false, "parts": [
+  {"draw": "sky", "at": [0, 4, 152, 152], "when": ["weather"]},
+  {"draw": {"text": {"text": "{degrees}", "size": 104, "weight": 400}}, "at": [184, 0, 248, 104], "when": ["weather"]},
+  {"draw": {"text": {"text": "{sky}", "size": 18, "weight": 500}}, "at": [188, 108, 228, 28], "when": ["weather"]},
+  {"draw": {"text": {"text": {"en": "High {high}, low {low}", "tr": "En yüksek {high}, en düşük {low}", "zh-CN": "最高 {high}，最低 {low}"}, "size": 15, "weight": 500}}, "at": [188, 136, 228, 24], "strength": 0.72, "when": ["weather"]},
+  {"draw": {"text": {"text": {"en": "No weather yet", "tr": "Hava durumu henüz yok", "zh-CN": "暂无天气"}, "size": 18, "weight": 500, "align": "center"}}, "at": [0, 68, 432, 32], "strength": 0.72, "when": ["noWeather"]}
+]}

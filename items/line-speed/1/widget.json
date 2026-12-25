@@ -1,0 +1,6 @@
+{"id": "line-speed", "version": 1, "title": "Line speed", "about": "Download and upload right now", "size": [496, 88], "glass": false, "parts": [
+  {"draw": {"text": {"text": "{download}", "size": 40, "weight": 400}}, "at": [0, 0, 248, 56]},
+  {"draw": {"text": {"text": {"en": "Download", "tr": "İndirme", "zh-CN": "下载"}, "size": 16, "weight": 500}}, "at": [0, 60, 240, 28], "strength": 0.72},
+  {"draw": {"text": {"text": "{upload}", "size": 40, "weight": 400}}, "at": [248, 0, 248, 56]},
+  {"draw": {"text": {"text": {"en": "Upload", "tr": "Yükleme", "zh-CN": "上传"}, "size": 16, "weight": 500}}, "at": [248, 60, 240, 28], "strength": 0.72}
+]}

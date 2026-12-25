@@ -1,0 +1,5 @@
+{"id": "day-sheet", "version": 1, "title": "Day sheet", "about": "The date as large as a clock", "size": [240, 256], "glass": false, "parts": [
+  {"draw": {"text": {"text": "{weekday}", "size": 24, "weight": 500, "align": "center"}}, "at": [0, 0, 240, 36], "color": "accent"},
+  {"draw": {"text": {"text": "{day}", "size": 184, "weight": 400, "align": "center"}}, "at": [0, 36, 240, 184]},
+  {"draw": {"text": {"text": "{month}", "size": 20, "weight": 500, "align": "center"}}, "at": [0, 224, 240, 32], "strength": 0.72}
+]}

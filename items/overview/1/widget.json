@@ -1,0 +1,10 @@
+{"id": "overview", "version": 1, "title": "Overview", "about": "Time, week and weather on one strip of glass", "size": [600, 120], "glass": true, "parts": [
+  {"draw": {"text": {"text": "{hour}:{minute}", "size": 48, "weight": 400}}, "at": [24, 20, 168, 52]},
+  {"draw": {"text": {"text": {"en": "{month}, week {weekNumber}", "tr": "{month}, {weekNumber}. hafta", "zh-CN": "{month}，第 {weekNumber} 周"}, "size": 15, "weight": 500}}, "at": [24, 76, 168, 24], "strength": 0.72},
+  {"draw": "week", "at": [196, 24, 252, 72]},
+  {"draw": "sky", "at": [468, 24, 40, 40], "when": ["weather"]},
+  {"draw": {"text": {"text": "{degrees}", "size": 32, "weight": 400}}, "at": [516, 20, 80, 48], "when": ["weather"]},
+  {"draw": {"text": {"text": "{high} / {low}", "size": 15, "weight": 500}}, "at": [468, 76, 116, 24], "strength": 0.72, "when": ["weather"]},
+  {"draw": {"text": {"text": {"en": "{yearShare}%", "tr": "%{yearShare}", "zh-CN": "{yearShare}%"}, "size": 32, "weight": 400}}, "at": [468, 20, 120, 48], "when": ["noWeather"]},
+  {"draw": {"text": {"text": {"en": "of the year", "tr": "yıl geçti", "zh-CN": "今年已过"}, "size": 15, "weight": 500}}, "at": [468, 76, 120, 24], "strength": 0.72, "when": ["noWeather"]}
+]}

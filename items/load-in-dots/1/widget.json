@@ -1,0 +1,14 @@
+{"id": "load-in-dots", "version": 1, "title": "Load in dots", "about": "Each dot is 5 percent", "size": [400, 168], "glass": true, "parts": [
+  {"draw": {"text": {"text": {"en": "Processor", "tr": "İşlemci", "zh-CN": "处理器"}, "size": 15, "weight": 500}}, "at": [24, 20, 100, 32]},
+  {"draw": {"dots": {"value": "cpu", "count": 20, "columns": 20, "dot": 0.6}}, "at": [126, 31, 200, 10], "color": "accent"},
+  {"draw": {"text": {"text": {"en": "{cpu}%", "tr": "%{cpu}", "zh-CN": "{cpu}%"}, "size": 15, "weight": 500, "align": "right"}}, "at": [328, 20, 48, 32], "strength": 0.72},
+  {"draw": {"text": {"text": {"en": "Graphics", "tr": "Ekran kartı", "zh-CN": "显卡"}, "size": 15, "weight": 500}}, "at": [24, 52, 100, 32]},
+  {"draw": {"dots": {"value": "gpu", "count": 20, "columns": 20, "dot": 0.6}}, "at": [126, 63, 200, 10], "color": "accent"},
+  {"draw": {"text": {"text": {"en": "{gpu}%", "tr": "%{gpu}", "zh-CN": "{gpu}%"}, "size": 15, "weight": 500, "align": "right"}}, "at": [328, 52, 48, 32], "strength": 0.72},
+  {"draw": {"text": {"text": {"en": "Memory", "tr": "Bellek", "zh-CN": "内存"}, "size": 15, "weight": 500}}, "at": [24, 84, 100, 32]},
+  {"draw": {"dots": {"value": "memory", "count": 20, "columns": 20, "dot": 0.6}}, "at": [126, 95, 200, 10], "color": "accent"},
+  {"draw": {"text": {"text": {"en": "{memory}%", "tr": "%{memory}", "zh-CN": "{memory}%"}, "size": 15, "weight": 500, "align": "right"}}, "at": [328, 84, 48, 32], "strength": 0.72},
+  {"draw": {"text": {"text": {"en": "Disk", "tr": "Disk", "zh-CN": "磁盘"}, "size": 15, "weight": 500}}, "at": [24, 116, 100, 32]},
+  {"draw": {"dots": {"value": "disk", "count": 20, "columns": 20, "dot": 0.6}}, "at": [126, 127, 200, 10], "color": "accent"},
+  {"draw": {"text": {"text": {"en": "{disk}%", "tr": "%{disk}", "zh-CN": "{disk}%"}, "size": 15, "weight": 500, "align": "right"}}, "at": [328, 116, 48, 32], "strength": 0.72}
+]}

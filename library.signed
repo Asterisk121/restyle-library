@@ -1,7 +1,124 @@
-4685e58f3f9b642207cd80599694355e47647c9add6c91e4e60e3b398b387bd850fee9d98583440943ff1d4b90a976abf783a94bbe6407b0ab58b49d5470bacc
+7d7a033510efc1b3919f47e0555340f39bfe652b9a1c7f59c7b36627a35bfd860c7ddcc4bcb11d8820c7d9c692b8d46c7b9adfc278771c0d3bd6b85ec4910d5d
 {
   "format": 1,
   "items": [
+    {
+      "about": "The date as large as a clock",
+      "id": "day-sheet",
+      "kind": "widget",
+      "preview": "e79c1a1849b03aa3e4f099cd124791da3f11436aeb4ab78b30089269c01f2e8d",
+      "title": "Day sheet",
+      "version": 1,
+      "widget": "f14ac222b2ff045c089c95b432d81ff5af17aa6c2f83d5e2fcc40679312519e2"
+    },
+    {
+      "about": "Where the temperature is between the low and the high of the day",
+      "id": "high-and-low",
+      "kind": "widget",
+      "preview": "be996454d33562144ace10f4901ed527874ee89c1eae8140400fa4da1f1115c3",
+      "title": "High and low",
+      "version": 1,
+      "widget": "8aeae3c1c3342d805bf56d069163ee524d75b39d7f696b5f3d66005c1c8d24b4"
+    },
+    {
+      "about": "The hour in digits, the minutes as a ring that fills",
+      "id": "hour-ring",
+      "kind": "widget",
+      "preview": "6d8213a3338e0929c6dc33d28635cbe2b952f384de8ed0ef1fc1b35e9eec031e",
+      "title": "Hour ring",
+      "version": 1,
+      "widget": "3aafbbebc024e3e03f8a00fd4dc284eba142df259e30581857b48bf12d96448a"
+    },
+    {
+      "about": "Download and upload right now",
+      "id": "line-speed",
+      "kind": "widget",
+      "preview": "5a0aaecfb4f226ad44dd32e5a620e9bed58fd55262bd001dc7d807bc8e8749bd",
+      "title": "Line speed",
+      "version": 1,
+      "widget": "f3d7656b0a36f73d5428ed89b45fb18de8470c9e9f1e7ec4abf1929aab1756f8"
+    },
+    {
+      "about": "Each dot is 5 percent",
+      "id": "load-in-dots",
+      "kind": "widget",
+      "preview": "8bf5af48ae5db8cacc8a1a2634e50c55f984f26772b815f4b9d79f3bb121b9b6",
+      "title": "Load in dots",
+      "version": 1,
+      "widget": "a3975ca2c5c1df8bbc701dcea4ba096edaff3e83ac601fe40058efa4b461258b"
+    },
+    {
+      "about": "The whole month on the wallpaper",
+      "id": "month-page",
+      "kind": "widget",
+      "preview": "f5402fb5b03cc07a6e19b9400e1ed646d91a40d9345d7bbffc68b7c778d63260",
+      "title": "Month page",
+      "version": 1,
+      "widget": "042672df460b38393fafcf7193c45c176ec71aa4579d9765073b1968303bed62"
+    },
+    {
+      "about": "The sky drawn large beside the temperature",
+      "id": "open-sky",
+      "kind": "widget",
+      "preview": "cde6d556a90f33acca6faab1f846903222856494a84c280332cbab9bb4186ee3",
+      "title": "Open sky",
+      "version": 1,
+      "widget": "70386f8c08cf4805ef01694bb33c72124abdbef5d5ab409cdca54a2239d58d91"
+    },
+    {
+      "about": "Time, week and weather on one strip of glass",
+      "id": "overview",
+      "kind": "widget",
+      "preview": "6f5c9a4364cf2cdb772f7355ea0b82399b856d38e64435c1325ee102d7b67501",
+      "title": "Overview",
+      "version": 1,
+      "widget": "876dfa6d9dc77180c9c3d7747caa028d9b5552b12593132b1a4a4c482fc895eb"
+    },
+    {
+      "about": "Day, weather and place written out",
+      "id": "sentence",
+      "kind": "widget",
+      "preview": "26bb3e05f845e857669d8f4c42a95807a7614cc5f02e40a6acc29fdf5671c3d9",
+      "title": "Sentence",
+      "version": 1,
+      "widget": "3085ce791df74982bb4f475281e94e63a86282979c6202ba502f9c73abda32db"
+    },
+    {
+      "about": "The time, and under it the song while music plays",
+      "id": "time-and-song",
+      "kind": "widget",
+      "preview": "78fcb58f87501c95778e7b47807144eb5d377e207eea56a6152458b4656c7ab3",
+      "title": "Time and song",
+      "version": 1,
+      "widget": "3b38293fc47838b120ec8e2a52139197948df1b78b5f95d1aeb4c09536ad514e"
+    },
+    {
+      "about": "How much of the day, week, month and year is over",
+      "id": "time-passed",
+      "kind": "widget",
+      "preview": "695ec90fd39fd60bc3ee17b1b83e175b7d7bf76fa7830e2a58f2ef09a7dd485e",
+      "title": "Time passed",
+      "version": 1,
+      "widget": "ed79dd77668fa78ec3336ee9364fa7adaea294b491f020a025fab9f91b23031b"
+    },
+    {
+      "about": "Seven dates in a row, today in the accent colour",
+      "id": "week-line",
+      "kind": "widget",
+      "preview": "d5ab73bf3bcfee79752e25f97bf9c90f12e459f2246add0c486700f16182c704",
+      "title": "Week line",
+      "version": 1,
+      "widget": "7c420e3f7778e0d337ef4a48c508e4e405295dbde2ab319b89f6b1408b44e870"
+    },
+    {
+      "about": "One dot for each day, one row for each month",
+      "id": "year-in-dots",
+      "kind": "widget",
+      "preview": "80837e63b65ce71b8d79f259b7ac98d4c2f3c3cacfa391f47c6f971eb770728b",
+      "title": "Year in dots",
+      "version": 1,
+      "widget": "aed4660f2a707254f94b81961441d664df639a1260309d8f9a2591c50023bae6"
+    },
     {
       "about": "Rings of ink that drift on water.",
       "id": "marbled",
@@ -33,5 +150,5 @@
       "version": 1
     }
   ],
-  "serial": 1
+  "serial": 2
 }

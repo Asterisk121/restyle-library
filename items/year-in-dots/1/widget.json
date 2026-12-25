@@ -1,0 +1,5 @@
+{"id": "year-in-dots", "version": 1, "title": "Year in dots", "about": "One dot for each day, one row for each month", "size": [416, 224], "glass": true, "parts": [
+  {"draw": {"text": {"text": "{year}", "size": 20, "weight": 600}}, "at": [25, 20, 120, 28]},
+  {"draw": {"text": {"text": {"en": "{daysLeft} days left", "tr": "{daysLeft} gün kaldı", "zh-CN": "还剩 {daysLeft} 天"}, "size": 15, "weight": 500, "align": "right"}}, "at": [171, 20, 220, 28], "strength": 0.72},
+  {"draw": "year", "at": [22, 61, 372, 144]}
+]}

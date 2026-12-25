@@ -1,0 +1,14 @@
+{"id": "time-passed", "version": 1, "title": "Time passed", "about": "How much of the day, week, month and year is over", "size": [320, 164], "glass": false, "parts": [
+  {"draw": {"text": {"text": {"en": "Day", "tr": "Gün", "zh-CN": "今天"}, "size": 16, "weight": 500}}, "at": [0, 0, 160, 24]},
+  {"draw": {"text": {"text": {"en": "{dayShare}%", "tr": "%{dayShare}", "zh-CN": "{dayShare}%"}, "size": 16, "weight": 500, "align": "right"}}, "at": [240, 0, 80, 24], "strength": 0.72},
+  {"draw": {"bar": "day"}, "at": [0, 28, 320, 4], "color": "accent"},
+  {"draw": {"text": {"text": {"en": "Week", "tr": "Hafta", "zh-CN": "本周"}, "size": 16, "weight": 500}}, "at": [0, 44, 160, 24]},
+  {"draw": {"text": {"text": {"en": "{weekShare}%", "tr": "%{weekShare}", "zh-CN": "{weekShare}%"}, "size": 16, "weight": 500, "align": "right"}}, "at": [240, 44, 80, 24], "strength": 0.72},
+  {"draw": {"bar": "week"}, "at": [0, 72, 320, 4], "color": "accent"},
+  {"draw": {"text": {"text": {"en": "Month", "tr": "Ay", "zh-CN": "本月"}, "size": 16, "weight": 500}}, "at": [0, 88, 160, 24]},
+  {"draw": {"text": {"text": {"en": "{monthShare}%", "tr": "%{monthShare}", "zh-CN": "{monthShare}%"}, "size": 16, "weight": 500, "align": "right"}}, "at": [240, 88, 80, 24], "strength": 0.72},
+  {"draw": {"bar": "month"}, "at": [0, 116, 320, 4], "color": "accent"},
+  {"draw": {"text": {"text": {"en": "Year", "tr": "Yıl", "zh-CN": "今年"}, "size": 16, "weight": 500}}, "at": [0, 132, 160, 24]},
+  {"draw": {"text": {"text": {"en": "{yearShare}%", "tr": "%{yearShare}", "zh-CN": "{yearShare}%"}, "size": 16, "weight": 500, "align": "right"}}, "at": [240, 132, 80, 24], "strength": 0.72},
+  {"draw": {"bar": "year"}, "at": [0, 160, 320, 4], "color": "accent"}
+]}
