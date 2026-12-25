@@ -1,0 +1,58 @@
+{
+  "id": "marbled",
+  "version": 1,
+  "title": "Floating ink",
+  "about": "Rings of ink that drift on water.",
+  "sharp": true,
+  "shares": [0.79, 0.05, 0.06, 0.04, 0.0, 0.0],
+  "colors": [
+    {
+      "id": "washi",
+      "label": "Rice paper",
+      "rgb": ["#ece6d8", "#1d2a44", "#37507a", "#b8412c", "#5d7391", "#ffffff"]
+    },
+    {
+      "id": "ink",
+      "label": "Ink",
+      "rgb": ["#10141d", "#c3cddd", "#7485a6", "#d8583c", "#5f7796", "#dfe8f5"]
+    },
+    {
+      "id": "indigo",
+      "label": "Indigo",
+      "rgb": ["#1e2e56", "#e4ded0", "#9fb0cf", "#d9a441", "#7f95bf", "#eef0f4"]
+    },
+    {
+      "id": "tea",
+      "label": "Tea",
+      "rgb": ["#d6c19c", "#4a2f22", "#7a4e33", "#2f5a56", "#94683f", "#fff4dc"]
+    },
+    {
+      "id": "moss",
+      "label": "Moss",
+      "rgb": ["#17211b", "#cfd5bd", "#7f9477", "#c98a4b", "#5f7f6a", "#e6eed8"]
+    }
+  ],
+  "knobs": [
+    {
+      "key": "rings",
+      "label": "Rings",
+      "min": 40,
+      "max": 160,
+      "default": 100
+    },
+    {
+      "key": "line",
+      "label": "Line width",
+      "min": 0,
+      "max": 100,
+      "default": 50
+    },
+    {
+      "key": "swirl",
+      "label": "Swirl",
+      "min": 0,
+      "max": 100,
+      "default": 50
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "sand",
+  "version": 1,
+  "title": "Raked sand",
+  "about": "A sand garden in a low sun that moves slowly.",
+  "sharp": true,
+  "shares": [0.49, 0.46, 0.0, 0.02, 0.0, 0.04],
+  "colors": [
+    {
+      "id": "dune",
+      "label": "Dune",
+      "rgb": ["#d9cdb8", "#6d6470", "#2f3236", "#8a8a86", "#5f6d4a", "#fff3dc"]
+    },
+    {
+      "id": "dusk",
+      "label": "Dusk",
+      "rgb": ["#93675b", "#372942", "#2a2430", "#7d6c70", "#55583f", "#d29a78"]
+    },
+    {
+      "id": "moonlight",
+      "label": "Moonlight",
+      "rgb": ["#5f6f88", "#1a2233", "#10151e", "#5a6474", "#2f423c", "#9fb2d2"]
+    },
+    {
+      "id": "lava",
+      "label": "Black sand",
+      "rgb": ["#4c4b4c", "#151517", "#8f8a80", "#d2ccc0", "#6c7a52", "#a8a39a"]
+    },
+    {
+      "id": "clay",
+      "label": "Clay",
+      "rgb": ["#a95c40", "#45222c", "#2b2224", "#7e7069", "#64673c", "#d18a5e"]
+    }
+  ],
+  "knobs": [
+    {
+      "key": "rake",
+      "label": "Groove width",
+      "min": 16,
+      "max": 44,
+      "default": 26
+    },
+    {
+      "key": "depth",
+      "label": "Groove depth",
+      "min": 0,
+      "max": 100,
+      "default": 38
+    },
+    {
+      "key": "stones",
+      "label": "Stone size",
+      "min": 60,
+      "max": 130,
+      "default": 100
+    }
+  ]
+}

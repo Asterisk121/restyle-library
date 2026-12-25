@@ -1,0 +1,58 @@
+{
+  "id": "ridges",
+  "version": 1,
+  "title": "Ridges",
+  "about": "Mountains with mist drifting through the valleys.",
+  "sharp": true,
+  "shares": [0.36, 0.18, 0.08, 0.14, 0.12, 0.01],
+  "colors": [
+    {
+      "id": "morning",
+      "label": "Morning",
+      "rgb": ["#7f97a8", "#d9c9b8", "#8b9aa6", "#16232c", "#c3c8c6", "#fbe9c8"]
+    },
+    {
+      "id": "dusk",
+      "label": "Dusk",
+      "rgb": ["#302b46", "#a8644f", "#6e4860", "#15111d", "#8c5c64", "#ffd3a2"]
+    },
+    {
+      "id": "night",
+      "label": "Night",
+      "rgb": ["#0a111f", "#22334c", "#2b3c55", "#05080d", "#3c5069", "#dfe7f2"]
+    },
+    {
+      "id": "pine",
+      "label": "Pine",
+      "rgb": ["#8fa8a0", "#d5dac6", "#86a096", "#10231e", "#bccbbd", "#f6f0d2"]
+    },
+    {
+      "id": "ember",
+      "label": "Ember",
+      "rgb": ["#2a1a1e", "#b5502c", "#7a3a2e", "#120b0c", "#96543f", "#ffc07a"]
+    }
+  ],
+  "knobs": [
+    {
+      "key": "mist",
+      "label": "Mist",
+      "min": 0,
+      "max": 100,
+      "default": 50
+    },
+    {
+      "key": "trees",
+      "label": "Tree height",
+      "min": 0,
+      "max": 100,
+      "default": 50
+    },
+    {
+      "key": "sun",
+      "label": "Sun size",
+      "min": 0,
+      "max": 100,
+      "default": 50
+    }
+  ]
+}
