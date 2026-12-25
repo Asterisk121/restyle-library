@@ -1,0 +1,5 @@
+{"id": "new-word", "version": 1, "minApp": "2.5.0", "title": "New word", "about": "A word worth knowing and what it means", "size": [480, 140], "glass": false, "parts": [
+  {"draw": {"text": {"text": "{word}", "size": 72, "weight": 400}}, "at": [0, 0, 480, 88]},
+  {"draw": {"text": {"text": "{meaning}", "size": 18, "weight": 500}}, "at": [4, 100, 476, 32], "strength": 0.72},
+  {"draw": {"press": "word"}, "at": [0, 0, 480, 140]}
+]}

@@ -1,7 +1,107 @@
-2c7b4abf9b950547c034c7fd3b6764fbb0e4ddf6a28d42821ab0fedcad7632a43c3b2e3db0ae38317c5654b62e5324a737430590bc7858186b3583af7b492e96
+341c08b894279a6580505f6c152402abfb7f6f3f48cb1126d3e595102758c829d1f4b6940be4bcb70aaa38403185b201372925ccf2c59be57bd5949392ba79d0
 {
   "format": 1,
   "items": [
+    {
+      "about": "Press it and the circle guides one minute of slow breathing, then rests",
+      "id": "breathe",
+      "kind": "widget",
+      "minApp": "2.5.0",
+      "preview": "2e0c4f0346e4d5e6d03557fc1019dc3c908b21ef6ffc253b0a4f210a6e1ac287",
+      "title": "Breathe",
+      "version": 1,
+      "widget": "66e0dc3a9354c494bf66cfc507d1c870e91adf15e1ac9cd9aa81fec9f146691d"
+    },
+    {
+      "about": "Tape winds from the left reel to the right one as the song plays",
+      "id": "cassette",
+      "kind": "widget",
+      "minApp": "2.5.0",
+      "preview": "ec3552082786e1f98d8cbe2bbca1aa7c0f34eb250d2e5d51a59ef6977c83c9c4",
+      "title": "Cassette",
+      "version": 1,
+      "widget": "aec47a40ed5f20093e21e7910abc2767688298c939f250111df571b01be7c36e"
+    },
+    {
+      "about": "What is left in your wireless things",
+      "id": "charge",
+      "kind": "widget",
+      "minApp": "2.5.0",
+      "preview": "96cf28f84cf787234132636c8917dd6137260aed963233de14d38866f8d7a3a4",
+      "title": "Charge",
+      "version": 1,
+      "widget": "b82d7752f986495227468394ee1483e76a17bbba8efd1e1db71f086636ee2792"
+    },
+    {
+      "about": "Press to roll, for when you cannot decide",
+      "id": "dice",
+      "kind": "widget",
+      "minApp": "2.5.0",
+      "preview": "adbf408a02ad65edee38f0ddeaf52bb758722a2e1086878a4a0025c3ebc88f48",
+      "title": "Dice",
+      "version": 1,
+      "widget": "02ce50c461515accef146035320be6c1f80bbd88938dea1b8176e161bd47b428"
+    },
+    {
+      "about": "Grows one leaf for each focus session you finish",
+      "id": "focus-plant",
+      "kind": "widget",
+      "minApp": "2.5.0",
+      "preview": "5fe02ef52dc49c64baaf02e0d162f3b9dc8a5be494558197e8bfc470bc78ea5d",
+      "title": "Focus plant",
+      "version": 1,
+      "widget": "4956a7bdaba9d4551398bba614fd4662f52236d4bc64207cc716f4059415d1e3"
+    },
+    {
+      "about": "Press today's circle when you have done it",
+      "id": "habits",
+      "kind": "widget",
+      "minApp": "2.5.0",
+      "preview": "c9a1b33acd625728f7c9298980419394c9d12b7701b84a379770db66136420ae",
+      "title": "Habits",
+      "version": 1,
+      "widget": "538081abf565563578f5f4ba49d14bdbca137b209af2bc726f1c79dde98b76bf"
+    },
+    {
+      "about": "A word worth knowing and what it means",
+      "id": "new-word",
+      "kind": "widget",
+      "minApp": "2.5.0",
+      "preview": "2645f131a1405303b1186977b47e591552ab63f6e5f36f4f8cc1201459c14a68",
+      "title": "New word",
+      "version": 1,
+      "widget": "676f93bb37dbdb002c0c83b8eb0175363ad6ff38b0d9a556a1b2806c7c7e193b"
+    },
+    {
+      "about": "The one task that matters now, and nothing else",
+      "id": "one-thing",
+      "kind": "widget",
+      "minApp": "2.5.0",
+      "preview": "c25d8ce50fd7cbdee55dd3b7de3ea791dca26be44939b5c9c93415cf0aee7144",
+      "title": "One thing",
+      "version": 1,
+      "widget": "c25a676187fc6dbaed11333283f43981a1428817a41d31816a8e6a4163305840"
+    },
+    {
+      "about": "A photo of yours in a glass frame, a new one from your folder each day",
+      "id": "picture",
+      "kind": "widget",
+      "minApp": "2.5.0",
+      "preview": "6cc98396ada8d11816a79365b62ff12ea239ada1f37ced734279f5cd0d9e1c2a",
+      "title": "Picture",
+      "version": 1,
+      "widget": "750b123203fc22fc6e1107790975f0cf774eef442a8209fa6223eff387d99835"
+    },
+    {
+      "about": "How long you have been at the computer today, and in what",
+      "id": "screen-time",
+      "kind": "widget",
+      "minApp": "2.5.0",
+      "preview": "272296e56469173728ccd9d93fec9c5c08ddf492cc7bc1cf3a9c65daa0fc91bd",
+      "title": "Screen time",
+      "version": 1,
+      "widget": "eff2dcc831b042e31129afbc0539ac72a45fd63c8a9b796ae249134ce184213e"
+    },
     {
       "about": "Bands of colour that bend into each other, drawn by Restyle.",
       "id": "restyle-flow",
@@ -190,5 +290,5 @@
       "version": 1
     }
   ],
-  "serial": 3
+  "serial": 4
 }

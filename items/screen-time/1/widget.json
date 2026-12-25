@@ -1,0 +1,4 @@
+{"id": "screen-time", "version": 1, "minApp": "2.5.0", "title": "Screen time", "about": "How long you have been at the computer today, and in what", "size": [400, 232], "glass": true, "parts": [
+  {"draw": {"text": {"text": "{screenTime}", "size": 44, "weight": 400}}, "at": [24, 20, 352, 56]},
+  {"draw": "programs", "at": [24, 92, 352, 118]}
+]}

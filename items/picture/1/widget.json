@@ -1,0 +1,3 @@
+{"id": "picture", "version": 1, "minApp": "2.5.0", "title": "Picture", "about": "A photo of yours in a glass frame, a new one from your folder each day", "size": [376, 264], "glass": true, "parts": [
+  {"draw": {"picture": {"radius": 12}}, "at": [12, 12, 352, 240]}
+]}

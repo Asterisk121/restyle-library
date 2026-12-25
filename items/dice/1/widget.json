@@ -1,0 +1,5 @@
+{"id": "dice", "version": 1, "minApp": "2.5.0", "title": "Dice", "about": "Press to roll, for when you cannot decide", "size": [336, 160], "glass": false, "parts": [
+  {"draw": {"die": 0}, "at": [0, 0, 160, 160]},
+  {"draw": {"die": 1}, "at": [176, 0, 160, 160]},
+  {"draw": {"press": "roll"}, "at": [0, 0, 336, 160]}
+]}

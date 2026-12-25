@@ -1,0 +1,12 @@
+{"id": "cassette", "version": 1, "minApp": "2.5.0", "title": "Cassette", "about": "Tape winds from the left reel to the right one as the song plays", "size": [400, 264], "glass": true, "parts": [
+  {"draw": {"text": {"text": "{title}", "size": 20, "weight": 600}}, "at": [24, 20, 352, 28], "when": ["music"]},
+  {"draw": {"text": {"text": "{artist}", "size": 15, "weight": 500}}, "at": [24, 48, 352, 24], "strength": 0.72, "when": ["music"]},
+  {"draw": {"text": {"text": {"en": "Nothing playing", "tr": "Çalan bir şey yok", "zh-CN": "没有播放内容"}, "size": 20, "weight": 600}}, "at": [24, 20, 352, 28], "when": ["noMusic"]},
+  {"draw": {"text": {"text": {"en": "Play a song to start the tape", "tr": "Bandı başlatmak için bir şarkı çalın", "zh-CN": "播放歌曲，磁带就会转动"}, "size": 15, "weight": 500}}, "at": [24, 48, 352, 24], "strength": 0.72, "when": ["noMusic"]},
+  {"draw": {"reels": "song"}, "at": [88, 96, 224, 96]},
+  {"draw": {"text": {"text": "{elapsed}", "size": 15, "weight": 500}}, "at": [24, 212, 80, 32], "strength": 0.72, "when": ["music"]},
+  {"draw": {"button": "previous"}, "at": [132, 208, 40, 40], "when": ["music"]},
+  {"draw": {"button": "playPause"}, "at": [180, 208, 40, 40], "when": ["music"]},
+  {"draw": {"button": "next"}, "at": [228, 208, 40, 40], "when": ["music"]},
+  {"draw": {"text": {"text": "{remaining}", "size": 15, "weight": 500, "align": "right"}}, "at": [296, 212, 80, 32], "strength": 0.72, "when": ["music"]}
+]}

@@ -1,0 +1,4 @@
+{"id": "focus-plant", "version": 1, "minApp": "2.5.0", "title": "Focus plant", "about": "Grows one leaf for each focus session you finish", "size": [240, 296], "glass": false, "parts": [
+  {"draw": "plant", "at": [0, 0, 240, 248]},
+  {"draw": {"text": {"text": "{sessions}", "size": 18, "weight": 500, "align": "center"}}, "at": [0, 264, 240, 32], "strength": 0.72}
+]}

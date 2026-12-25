@@ -1,0 +1,3 @@
+{"id": "breathe", "version": 1, "minApp": "2.5.0", "title": "Breathe", "about": "Press it and the circle guides one minute of slow breathing, then rests", "size": [256, 256], "glass": false, "parts": [
+  {"draw": "breath", "at": [0, 0, 256, 256]}
+]}

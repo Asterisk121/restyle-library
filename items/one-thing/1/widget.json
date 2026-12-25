@@ -1,0 +1,3 @@
+{"id": "one-thing", "version": 1, "minApp": "2.5.0", "title": "One thing", "about": "The one task that matters now, and nothing else", "size": [520, 88], "glass": false, "parts": [
+  {"draw": "task", "at": [0, 0, 520, 88]}
+]}
