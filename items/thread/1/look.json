@@ -1,0 +1,51 @@
+{
+  "id": "thread",
+  "version": 1,
+  "title": "Thread",
+  "about": "One thread of light that sways.",
+  "sharp": true,
+  "shares": [0.9, 0.09, 0.0, 0.01, 0.0, 0.0],
+  "colors": [
+    {
+      "id": "night",
+      "label": "Night",
+      "rgb": ["#07090d", "#131a26", "#ffe9cf", "#e8a868", "#07090d", "#07090d"]
+    },
+    {
+      "id": "ice",
+      "label": "Ice",
+      "rgb": ["#06090e", "#101e2e", "#e6f3ff", "#6aa8e0", "#06090e", "#06090e"]
+    },
+    {
+      "id": "moss",
+      "label": "Moss",
+      "rgb": ["#060b09", "#10211a", "#e9ffec", "#5fc08a", "#060b09", "#060b09"]
+    },
+    {
+      "id": "coral",
+      "label": "Coral",
+      "rgb": ["#0c0707", "#241212", "#ffe6dc", "#e0604a", "#0c0707", "#0c0707"]
+    },
+    {
+      "id": "paper",
+      "label": "Paper",
+      "rgb": ["#e6e0d5", "#f1ece3", "#2c2a28", "#1c1712", "#e6e0d5", "#e6e0d5"]
+    }
+  ],
+  "knobs": [
+    {
+      "key": "sway",
+      "label": "Sway",
+      "min": 0,
+      "max": 100,
+      "default": 50
+    },
+    {
+      "key": "glow",
+      "label": "Glow",
+      "min": 0,
+      "max": 100,
+      "default": 50
+    }
+  ]
+}

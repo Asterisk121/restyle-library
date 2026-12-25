@@ -1,0 +1,51 @@
+{
+  "id": "arc",
+  "version": 1,
+  "title": "Arc",
+  "about": "One curve of light on a dark ground.",
+  "sharp": true,
+  "shares": [0.49, 0.49, 0.01, 0.01, 0.0, 0.0],
+  "colors": [
+    {
+      "id": "blue",
+      "label": "Blue",
+      "rgb": ["#04060b", "#030409", "#4f8fe0", "#1c3f8a", "#f2f6ff", "#04060b"]
+    },
+    {
+      "id": "ember",
+      "label": "Ember",
+      "rgb": ["#080504", "#050302", "#e0763a", "#8a2f18", "#fff0dc", "#080504"]
+    },
+    {
+      "id": "teal",
+      "label": "Teal",
+      "rgb": ["#03080a", "#020607", "#3fc0b0", "#14626a", "#effffa", "#03080a"]
+    },
+    {
+      "id": "rose",
+      "label": "Rose",
+      "rgb": ["#0a0608", "#060305", "#d9688a", "#702a52", "#fff0f2", "#0a0608"]
+    },
+    {
+      "id": "white",
+      "label": "White",
+      "rgb": ["#070708", "#040405", "#b8bcc4", "#44484f", "#ffffff", "#070708"]
+    }
+  ],
+  "knobs": [
+    {
+      "key": "light",
+      "label": "Light",
+      "min": 0,
+      "max": 100,
+      "default": 50
+    },
+    {
+      "key": "height",
+      "label": "Height",
+      "min": 0,
+      "max": 100,
+      "default": 50
+    }
+  ]
+}

@@ -1,7 +1,37 @@
-341c08b894279a6580505f6c152402abfb7f6f3f48cb1126d3e595102758c829d1f4b6940be4bcb70aaa38403185b201372925ccf2c59be57bd5949392ba79d0
+fb75db689e56d4c6393f945b16ed52486c9fd221ef3b37835ac968f3c1fa296ca27f9a1411bb5a5df4a1016ce75715715a403831aec50e04fc9f10db7ccae631
 {
   "format": 1,
   "items": [
+    {
+      "about": "One curve of light on a dark ground.",
+      "id": "arc",
+      "kind": "wallpaper",
+      "look": "1b4b66544dfd6493fdd18574e728758e1b4de0ac0e40c78d2c728dbf46292069",
+      "preview": "ee619532f61883ffd5e123a1e5c5f8e8250f053e30bbda6db0f1d7eb415aa330",
+      "shader": "e82f1966832880479eba2fd8759be3381464bc621a26409e45280c7b5531c987",
+      "title": "Arc",
+      "version": 1
+    },
+    {
+      "about": "One sheet lying over another.",
+      "id": "one-fold",
+      "kind": "wallpaper",
+      "look": "a9ec187f9f4462984b8c7c83fdce96bbcc2f627aa3fa4aaf3d14e303052027fb",
+      "preview": "ed2ab8c63cee652d022780ee75d41d6f4a66f21e14f6efe776d96f13760705c9",
+      "shader": "9601758d8ce41d40e43bd34eae3224fec73ec01161d7e10254b1c835c5658650",
+      "title": "One fold",
+      "version": 1
+    },
+    {
+      "about": "One thread of light that sways.",
+      "id": "thread",
+      "kind": "wallpaper",
+      "look": "c6bebd6ec1e791895e9fdf93bba6d049c2c49616457de27b1285632d2e08368f",
+      "preview": "e3760b425ce906f9d2f63cc069b78b72c80cb96a81d40169395b5769c51660a1",
+      "shader": "6366f874f3a19527b35f239298791921dc032d5cca5aaf128d1ad0ac62ce9f53",
+      "title": "Thread",
+      "version": 1
+    },
     {
       "about": "Press it and the circle guides one minute of slow breathing, then rests",
       "id": "breathe",
@@ -290,5 +320,5 @@
       "version": 1
     }
   ],
-  "serial": 4
+  "serial": 5
 }

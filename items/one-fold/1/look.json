@@ -1,0 +1,51 @@
+{
+  "id": "one-fold",
+  "version": 1,
+  "title": "One fold",
+  "about": "One sheet lying over another.",
+  "sharp": true,
+  "shares": [0.5, 0.44, 0.06, 0.0, 0.0, 0.0],
+  "colors": [
+    {
+      "id": "sand",
+      "label": "Sand",
+      "rgb": ["#d9cfc2", "#e6ddd1", "#8a786a", "#fbf6ee", "#d9cfc2", "#d9cfc2"]
+    },
+    {
+      "id": "charcoal",
+      "label": "Charcoal",
+      "rgb": ["#1b1c1f", "#26282c", "#060708", "#53565e", "#1b1c1f", "#1b1c1f"]
+    },
+    {
+      "id": "navy",
+      "label": "Navy",
+      "rgb": ["#16233a", "#1e304e", "#070c17", "#4a6793", "#16233a", "#16233a"]
+    },
+    {
+      "id": "sage",
+      "label": "Sage",
+      "rgb": ["#b9c2ae", "#c8d0bd", "#66705c", "#e9eee0", "#b9c2ae", "#b9c2ae"]
+    },
+    {
+      "id": "clay",
+      "label": "Clay",
+      "rgb": ["#a85b42", "#b9694f", "#50241a", "#e6a88c", "#a85b42", "#a85b42"]
+    }
+  ],
+  "knobs": [
+    {
+      "key": "curve",
+      "label": "Curve",
+      "min": 0,
+      "max": 100,
+      "default": 50
+    },
+    {
+      "key": "shadow",
+      "label": "Shadow",
+      "min": 0,
+      "max": 100,
+      "default": 50
+    }
+  ]
+}
