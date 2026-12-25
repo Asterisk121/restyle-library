@@ -1,0 +1,63 @@
+{
+  "id": "restyle-fluted",
+  "version": 1,
+  "title": "Fluted glass",
+  "about": "Colour behind upright ribs of glass, drawn by Restyle.",
+  "sharp": true,
+  "shares": [0.12, 0.26, 0.24, 0.16, 0.16, 0.06],
+  "colors": [
+    {
+      "id": "dawn",
+      "label": "Dawn",
+      "rgb": ["#140a12", "#db6048", "#a6336a", "#eca458", "#4c2a76", "#f6cca0"]
+    },
+    {
+      "id": "northern",
+      "label": "Northern",
+      "rgb": ["#060b1a", "#1c7ca4", "#4650d2", "#1b9a84", "#26367e", "#9460dc"]
+    },
+    {
+      "id": "reef",
+      "label": "Reef",
+      "rgb": ["#04131a", "#128ba4", "#2460b2", "#2ba888", "#0e3e5e", "#8cd6e8"]
+    },
+    {
+      "id": "orchard",
+      "label": "Orchard",
+      "rgb": ["#0c0d07", "#c69016", "#da6530", "#6e9c3c", "#2a5a44", "#ecd388"]
+    },
+    {
+      "id": "graphite",
+      "label": "Graphite",
+      "rgb": ["#0a0b0d", "#3c4452", "#272c37", "#566070", "#1b1f28", "#8e97a8"]
+    },
+    {
+      "id": "paper",
+      "label": "Paper",
+      "rgb": ["#ebe8e2", "#b9c8ee", "#f0cbb8", "#c2dfd2", "#e6dcee", "#f7efdc"]
+    }
+  ],
+  "knobs": [
+    {
+      "key": "rib",
+      "label": "Rib width",
+      "min": 20,
+      "max": 110,
+      "default": 48
+    },
+    {
+      "key": "bend",
+      "label": "Bend",
+      "min": 0,
+      "max": 100,
+      "default": 60
+    },
+    {
+      "key": "shine",
+      "label": "Shine",
+      "min": 0,
+      "max": 100,
+      "default": 55
+    }
+  ]
+}

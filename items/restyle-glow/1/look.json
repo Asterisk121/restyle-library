@@ -1,0 +1,41 @@
+{
+  "id": "restyle-glow",
+  "version": 1,
+  "title": "Glow",
+  "about": "Slow pools of light, drawn by Restyle.",
+  "sharp": false,
+  "shares": [0.38, 0.26, 0.12, 0.12, 0.08, 0.04],
+  "colors": [
+    {
+      "id": "ink",
+      "label": "Ink",
+      "rgb": ["#07080d", "#141a35", "#30358a", "#1b5f6e", "#5b2c70", "#3e82e8"]
+    },
+    {
+      "id": "rosewood",
+      "label": "Rosewood",
+      "rgb": ["#0d0709", "#2a1420", "#7c2f4e", "#3a2c72", "#96543a", "#e0708c"]
+    },
+    {
+      "id": "fern",
+      "label": "Fern",
+      "rgb": ["#050a08", "#10231c", "#1d5a48", "#4a672c", "#1c4459", "#52b48c"]
+    },
+    {
+      "id": "slate",
+      "label": "Slate",
+      "rgb": ["#08090a", "#16181b", "#3a3e45", "#2b3138", "#46434c", "#8a96a8"]
+    },
+    {
+      "id": "ember",
+      "label": "Ember",
+      "rgb": ["#0c0705", "#26140c", "#94421c", "#6a2338", "#a06a22", "#e87a3a"]
+    },
+    {
+      "id": "paper",
+      "label": "Paper",
+      "rgb": ["#e9e6df", "#e4e0ea", "#bccaee", "#efcdbd", "#c6e0d3", "#2c2a24"]
+    }
+  ],
+  "knobs": []
+}

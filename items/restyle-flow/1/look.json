@@ -1,0 +1,56 @@
+{
+  "id": "restyle-flow",
+  "version": 1,
+  "title": "Flow",
+  "about": "Bands of colour that bend into each other, drawn by Restyle.",
+  "sharp": false,
+  "shares": [0.12, 0.26, 0.24, 0.16, 0.16, 0.06],
+  "colors": [
+    {
+      "id": "northern",
+      "label": "Northern",
+      "rgb": ["#060b1a", "#1c7ca4", "#4650d2", "#1b9a84", "#26367e", "#9460dc"]
+    },
+    {
+      "id": "dawn",
+      "label": "Dawn",
+      "rgb": ["#140a12", "#db6048", "#a6336a", "#eca458", "#4c2a76", "#f6cca0"]
+    },
+    {
+      "id": "reef",
+      "label": "Reef",
+      "rgb": ["#04131a", "#128ba4", "#2460b2", "#2ba888", "#0e3e5e", "#8cd6e8"]
+    },
+    {
+      "id": "orchard",
+      "label": "Orchard",
+      "rgb": ["#0c0d07", "#c69016", "#da6530", "#6e9c3c", "#2a5a44", "#ecd388"]
+    },
+    {
+      "id": "graphite",
+      "label": "Graphite",
+      "rgb": ["#0a0b0d", "#3c4452", "#272c37", "#566070", "#1b1f28", "#8e97a8"]
+    },
+    {
+      "id": "paper",
+      "label": "Paper",
+      "rgb": ["#ebe8e2", "#b9c8ee", "#f0cbb8", "#c2dfd2", "#e6dcee", "#f7efdc"]
+    }
+  ],
+  "knobs": [
+    {
+      "key": "waves",
+      "label": "Waves",
+      "min": 0,
+      "max": 100,
+      "default": 50
+    },
+    {
+      "key": "sheen",
+      "label": "Sheen",
+      "min": 0,
+      "max": 100,
+      "default": 35
+    }
+  ]
+}

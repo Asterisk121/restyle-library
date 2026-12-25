@@ -1,7 +1,47 @@
-7d7a033510efc1b3919f47e0555340f39bfe652b9a1c7f59c7b36627a35bfd860c7ddcc4bcb11d8820c7d9c692b8d46c7b9adfc278771c0d3bd6b85ec4910d5d
+2c7b4abf9b950547c034c7fd3b6764fbb0e4ddf6a28d42821ab0fedcad7632a43c3b2e3db0ae38317c5654b62e5324a737430590bc7858186b3583af7b492e96
 {
   "format": 1,
   "items": [
+    {
+      "about": "Bands of colour that bend into each other, drawn by Restyle.",
+      "id": "restyle-flow",
+      "kind": "wallpaper",
+      "look": "a2dfd038fcbe8b8b2b98e0c8295121e7d68fdff8c927ff20a66ea1b96b2170a8",
+      "preview": "eb36004218754510ca379a4586a7211748a04f01d8f32dc4f30fbb670422f985",
+      "shader": "01b20111fb96ea381489ff513fa2fd083a4a354996c9391216ada2876d13f911",
+      "title": "Flow",
+      "version": 1
+    },
+    {
+      "about": "Colour behind upright ribs of glass, drawn by Restyle.",
+      "id": "restyle-fluted",
+      "kind": "wallpaper",
+      "look": "767cccd331ae4cd5c746564420e226e144c60fbeca1f68920cdab040c5892f79",
+      "preview": "6bfafa7d7d2362f87c7b03b9314f9d580ac8fd47bc7f65bde4a5ac584e677698",
+      "shader": "73310b78789ebe1dadf7a44d9016965493fbf4fb1c7011e54243824eb56309e3",
+      "title": "Fluted glass",
+      "version": 1
+    },
+    {
+      "about": "Slow pools of light, drawn by Restyle.",
+      "id": "restyle-glow",
+      "kind": "wallpaper",
+      "look": "1fb2ac7eb76434e3c0ac0db7dde855d628d3ab0ad74a6e5c6dbf2d5bd5bb1f71",
+      "preview": "3c29c0bead96c456b60c085f246ef3a615dee6ccb09f1e21237da3fc07ce9a34",
+      "shader": "d89e520a26718498e769c9dc51d43dc103002e300281f11ba3b9d7d21133969a",
+      "title": "Glow",
+      "version": 1
+    },
+    {
+      "about": "Clear glass shapes with a rainbow film, drawn by Restyle.",
+      "id": "restyle-iridescent",
+      "kind": "wallpaper",
+      "look": "e461289bbd3edf79c37eed5f9d8a62deed90bfbe204530ba19f0de12ab167403",
+      "preview": "9b8e0cfbc52fd16a7d8aadbfa05a4be5c601ab3daf68ddb2a3230d6c1b896287",
+      "shader": "31d5ff3e77eb04acfbf294befadad56c23b19cfc98f997ba2b4f218ac0b34985",
+      "title": "Iridescent glass",
+      "version": 1
+    },
     {
       "about": "The date as large as a clock",
       "id": "day-sheet",
@@ -150,5 +190,5 @@
       "version": 1
     }
   ],
-  "serial": 2
+  "serial": 3
 }

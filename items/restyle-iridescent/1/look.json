@@ -1,0 +1,53 @@
+{
+  "id": "restyle-iridescent",
+  "version": 1,
+  "title": "Iridescent glass",
+  "about": "Clear glass shapes with a rainbow film, drawn by Restyle.",
+  "sharp": true,
+  "shares": [0.55, 0.45, 0.0, 0.0, 0.0, 0.0],
+  "colors": [
+    {
+      "id": "prism",
+      "label": "Prism",
+      "rgb": ["#14151c", "#040406", "#f25cc8", "#46d9f2", "#f5dc6a", "#ffffff"]
+    },
+    {
+      "id": "pearl",
+      "label": "Pearl",
+      "rgb": ["#20222a", "#0c0d11", "#f6c6e2", "#bfe6f5", "#f7ebc2", "#ffffff"]
+    },
+    {
+      "id": "midnight",
+      "label": "Midnight",
+      "rgb": ["#0e1734", "#040712", "#62e6c2", "#7f74f5", "#58bdf7", "#eaf2ff"]
+    },
+    {
+      "id": "amber",
+      "label": "Amber",
+      "rgb": ["#1a140c", "#070504", "#f7c355", "#f27a8e", "#6ed6dc", "#fff4e0"]
+    }
+  ],
+  "knobs": [
+    {
+      "key": "size",
+      "label": "Size",
+      "min": 60,
+      "max": 140,
+      "default": 100
+    },
+    {
+      "key": "film",
+      "label": "Rainbow",
+      "min": 0,
+      "max": 100,
+      "default": 80
+    },
+    {
+      "key": "gloss",
+      "label": "Gloss",
+      "min": 0,
+      "max": 150,
+      "default": 100
+    }
+  ]
+}
